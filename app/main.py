@@ -13,7 +13,8 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "https://musical-gumdrop-e89e0d.netlify.app"
+        "https://musical-gumdrop-e89e0d.netlify.app",
+        "https://rainbow-pithivier-1b7b47.netlify.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
