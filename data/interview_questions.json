@@ -1,0 +1,1622 @@
+[
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Data Scientist problem with limited information?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Data Scientist problem with limited information?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Data Scientist problem with limited information?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Data Scientist?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Data Scientist?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Data Scientist?"
+  },
+  {
+    "role": "Data Scientist",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Scientist work."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Scientist work."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Scientist work."
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Full-Stack Developer problem with limited information?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Full-Stack Developer problem with limited information?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Full-Stack Developer problem with limited information?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Full-Stack Developer?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Full-Stack Developer?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Full-Stack Developer?"
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Full-Stack Developer work."
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Full-Stack Developer work."
+  },
+  {
+    "role": "Full-Stack Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Full-Stack Developer work."
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core DevOps Engineer problem with limited information?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core DevOps Engineer problem with limited information?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core DevOps Engineer problem with limited information?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a DevOps Engineer?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a DevOps Engineer?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a DevOps Engineer?"
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to DevOps Engineer work."
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to DevOps Engineer work."
+  },
+  {
+    "role": "DevOps Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to DevOps Engineer work."
+  },
+  {
+    "role": "ML Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core ML Engineer problem with limited information?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core ML Engineer problem with limited information?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core ML Engineer problem with limited information?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a ML Engineer?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a ML Engineer?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a ML Engineer?"
+  },
+  {
+    "role": "ML Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to ML Engineer work."
+  },
+  {
+    "role": "ML Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to ML Engineer work."
+  },
+  {
+    "role": "ML Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to ML Engineer work."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Cybersecurity Analyst problem with limited information?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Cybersecurity Analyst problem with limited information?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Cybersecurity Analyst problem with limited information?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Cybersecurity Analyst?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Cybersecurity Analyst?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Cybersecurity Analyst?"
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cybersecurity Analyst work."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cybersecurity Analyst work."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cybersecurity Analyst work."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core UI/UX Designer problem with limited information?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core UI/UX Designer problem with limited information?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core UI/UX Designer problem with limited information?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a UI/UX Designer?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a UI/UX Designer?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a UI/UX Designer?"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to UI/UX Designer work."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to UI/UX Designer work."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to UI/UX Designer work."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Business Analyst problem with limited information?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Business Analyst problem with limited information?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Business Analyst problem with limited information?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Business Analyst?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Business Analyst?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Business Analyst?"
+  },
+  {
+    "role": "Business Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Business Analyst work."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Business Analyst work."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Business Analyst work."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Data Analyst problem with limited information?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Data Analyst problem with limited information?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Data Analyst problem with limited information?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Data Analyst?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Data Analyst?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Data Analyst?"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Analyst work."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Analyst work."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Analyst work."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Cloud Engineer problem with limited information?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Cloud Engineer problem with limited information?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Cloud Engineer problem with limited information?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Cloud Engineer?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Cloud Engineer?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Cloud Engineer?"
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cloud Engineer work."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cloud Engineer work."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Cloud Engineer work."
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Frontend Developer problem with limited information?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Frontend Developer problem with limited information?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Frontend Developer problem with limited information?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Frontend Developer?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Frontend Developer?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Frontend Developer?"
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Frontend Developer work."
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Frontend Developer work."
+  },
+  {
+    "role": "Frontend Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Frontend Developer work."
+  },
+  {
+    "role": "Backend Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Backend Developer problem with limited information?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Backend Developer problem with limited information?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Backend Developer problem with limited information?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Backend Developer?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Backend Developer?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Backend Developer?"
+  },
+  {
+    "role": "Backend Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Backend Developer work."
+  },
+  {
+    "role": "Backend Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Backend Developer work."
+  },
+  {
+    "role": "Backend Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Backend Developer work."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Product Manager problem with limited information?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Product Manager problem with limited information?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Product Manager problem with limited information?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Product Manager?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Product Manager?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Product Manager?"
+  },
+  {
+    "role": "Product Manager",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Product Manager work."
+  },
+  {
+    "role": "Product Manager",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Product Manager work."
+  },
+  {
+    "role": "Product Manager",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Product Manager work."
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core QA Automation Engineer problem with limited information?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core QA Automation Engineer problem with limited information?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core QA Automation Engineer problem with limited information?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a QA Automation Engineer?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a QA Automation Engineer?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a QA Automation Engineer?"
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to QA Automation Engineer work."
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to QA Automation Engineer work."
+  },
+  {
+    "role": "QA Automation Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to QA Automation Engineer work."
+  },
+  {
+    "role": "Database Administrator",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Database Administrator problem with limited information?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Database Administrator problem with limited information?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Database Administrator problem with limited information?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Database Administrator?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Database Administrator?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Database Administrator?"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Database Administrator work."
+  },
+  {
+    "role": "Database Administrator",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Database Administrator work."
+  },
+  {
+    "role": "Database Administrator",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Database Administrator work."
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core NLP Engineer problem with limited information?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core NLP Engineer problem with limited information?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core NLP Engineer problem with limited information?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a NLP Engineer?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a NLP Engineer?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a NLP Engineer?"
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to NLP Engineer work."
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to NLP Engineer work."
+  },
+  {
+    "role": "NLP Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to NLP Engineer work."
+  },
+  {
+    "role": "Data Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Data Engineer problem with limited information?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Data Engineer problem with limited information?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Data Engineer problem with limited information?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Data Engineer?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Data Engineer?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Data Engineer?"
+  },
+  {
+    "role": "Data Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Engineer work."
+  },
+  {
+    "role": "Data Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Engineer work."
+  },
+  {
+    "role": "Data Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Data Engineer work."
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Mobile App Developer problem with limited information?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Mobile App Developer problem with limited information?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Mobile App Developer problem with limited information?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Mobile App Developer?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Mobile App Developer?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Mobile App Developer?"
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Mobile App Developer work."
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Mobile App Developer work."
+  },
+  {
+    "role": "Mobile App Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Mobile App Developer work."
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Systems Administrator problem with limited information?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Systems Administrator problem with limited information?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Systems Administrator problem with limited information?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Systems Administrator?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Systems Administrator?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Systems Administrator?"
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Systems Administrator work."
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Systems Administrator work."
+  },
+  {
+    "role": "Systems Administrator",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Systems Administrator work."
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Marketing Analyst problem with limited information?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Marketing Analyst problem with limited information?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Marketing Analyst problem with limited information?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Marketing Analyst?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Marketing Analyst?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Marketing Analyst?"
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Marketing Analyst work."
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Marketing Analyst work."
+  },
+  {
+    "role": "Marketing Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Marketing Analyst work."
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Financial Analyst problem with limited information?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Financial Analyst problem with limited information?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Financial Analyst problem with limited information?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Financial Analyst?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Financial Analyst?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Financial Analyst?"
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Financial Analyst work."
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Financial Analyst work."
+  },
+  {
+    "role": "Financial Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Financial Analyst work."
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core AI Research Associate problem with limited information?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core AI Research Associate problem with limited information?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core AI Research Associate problem with limited information?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a AI Research Associate?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a AI Research Associate?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a AI Research Associate?"
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to AI Research Associate work."
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to AI Research Associate work."
+  },
+  {
+    "role": "AI Research Associate",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to AI Research Associate work."
+  },
+  {
+    "role": "Technical Writer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Technical Writer problem with limited information?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Technical Writer problem with limited information?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Technical Writer problem with limited information?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Technical Writer?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Technical Writer?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Technical Writer?"
+  },
+  {
+    "role": "Technical Writer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Technical Writer work."
+  },
+  {
+    "role": "Technical Writer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Technical Writer work."
+  },
+  {
+    "role": "Technical Writer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Technical Writer work."
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Project Coordinator problem with limited information?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Project Coordinator problem with limited information?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Project Coordinator problem with limited information?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Project Coordinator?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Project Coordinator?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Project Coordinator?"
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Project Coordinator work."
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Project Coordinator work."
+  },
+  {
+    "role": "Project Coordinator",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Project Coordinator work."
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core IT Support Specialist problem with limited information?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core IT Support Specialist problem with limited information?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core IT Support Specialist problem with limited information?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a IT Support Specialist?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a IT Support Specialist?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a IT Support Specialist?"
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to IT Support Specialist work."
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to IT Support Specialist work."
+  },
+  {
+    "role": "IT Support Specialist",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to IT Support Specialist work."
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Blockchain Developer problem with limited information?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Blockchain Developer problem with limited information?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Blockchain Developer problem with limited information?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Blockchain Developer?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Blockchain Developer?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Blockchain Developer?"
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Blockchain Developer work."
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Blockchain Developer work."
+  },
+  {
+    "role": "Blockchain Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Blockchain Developer work."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Robotics Engineer problem with limited information?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Robotics Engineer problem with limited information?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Robotics Engineer problem with limited information?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Robotics Engineer?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Robotics Engineer?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Robotics Engineer?"
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Robotics Engineer work."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Robotics Engineer work."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Robotics Engineer work."
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Growth Product Analyst problem with limited information?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Growth Product Analyst problem with limited information?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Growth Product Analyst problem with limited information?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Growth Product Analyst?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Growth Product Analyst?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Growth Product Analyst?"
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Growth Product Analyst work."
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Growth Product Analyst work."
+  },
+  {
+    "role": "Growth Product Analyst",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Growth Product Analyst work."
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core AR/VR Developer problem with limited information?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core AR/VR Developer problem with limited information?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core AR/VR Developer problem with limited information?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a AR/VR Developer?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a AR/VR Developer?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a AR/VR Developer?"
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to AR/VR Developer work."
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to AR/VR Developer work."
+  },
+  {
+    "role": "AR/VR Developer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to AR/VR Developer work."
+  },
+  {
+    "role": "Network Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Network Engineer problem with limited information?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Network Engineer problem with limited information?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Network Engineer problem with limited information?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Network Engineer?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Network Engineer?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Network Engineer?"
+  },
+  {
+    "role": "Network Engineer",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Network Engineer work."
+  },
+  {
+    "role": "Network Engineer",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Network Engineer work."
+  },
+  {
+    "role": "Network Engineer",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Network Engineer work."
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you approach a core Solutions Architect problem with limited information?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you approach a core Solutions Architect problem with limited information?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you approach a core Solutions Architect problem with limited information?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "hr",
+    "difficulty": "beginner",
+    "question": "What interests you about starting a career as a Solutions Architect?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "hr",
+    "difficulty": "intermediate",
+    "question": "What interests you about starting a career as a Solutions Architect?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "hr",
+    "difficulty": "advanced",
+    "question": "What interests you about starting a career as a Solutions Architect?"
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "behavioural",
+    "difficulty": "beginner",
+    "question": "Tell me about a time you solved a difficult problem relevant to Solutions Architect work."
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "behavioural",
+    "difficulty": "intermediate",
+    "question": "Tell me about a time you solved a difficult problem relevant to Solutions Architect work."
+  },
+  {
+    "role": "Solutions Architect",
+    "type": "behavioural",
+    "difficulty": "advanced",
+    "question": "Tell me about a time you solved a difficult problem relevant to Solutions Architect work."
+  }
+]
