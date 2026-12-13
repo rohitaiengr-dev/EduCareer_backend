@@ -9,14 +9,16 @@ from .routers.api import router
 from .services.ml_service import models as load_models
 
 app=FastAPI(title="EduCareer AI",version="1.0.0",description="Education and career intelligence platform")
-cors_origins = [
+configured_origins = os.getenv(
+    "CORS_ORIGINS",
+    "http://localhost:5173,http://127.0.0.1:5173",
+).split(",")
+cors_origins = {
     origin.strip().rstrip("/")
-    for origin in os.getenv(
-        "CORS_ORIGINS",
-        "http://localhost:5173,http://127.0.0.1:5173,https://splendorous-genie-8629a8.netlify.app",
-    ).split(",")
+    for origin in configured_origins
     if origin.strip()
-]
+}
+cors_origins.add("https://splendorous-genie-8629a8.netlify.app")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=cors_origins,
